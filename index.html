@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TTK Achados</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <img src="https://cdn.discordapp.com/attachments/1326571690305519667/1401957541801623644/ChatGPT_Image_3_de_ago._de_2025__19_25_30-removebg-preview.png?ex=68922a35&is=6890d8b5&hm=935c174c7d91b6bbe02cfd8b47a0dbf60ffc81ec86b62aa80a057bdccfbaef7b&" alt="Logo TTK Achados" style="height: 60px;">
+  <h1>TTK Achados</h1>
+  <p>Bem-vindo ao nosso catálogo de ofertas!</p>
+</header>>
+
+  <nav id="categorias">
+    <button onclick="filtrarCategoria('todos')">Todos</button>
+    <button onclick="filtrarCategoria('eletronicos')">Eletrônicos</button>
+    <button onclick="filtrarCategoria('esportes')">Esportes</button>
+    <button onclick="filtrarCategoria('materiais')">Materiais</button>
+    <button onclick="filtrarCategoria('casual')">Casual</button>
+    <button onclick="filtrarCategoria('gamer')">Gamer</button>
+  </nav>
+
+  <main id="produtos-container"></main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

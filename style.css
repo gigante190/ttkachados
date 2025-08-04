@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color: #2e003e;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.produto {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.produto img {
+  width: 100%;
+  height: auto;
+}
+
+.produto h3 {
+  font-size: 1rem;
+  margin: 0.5rem;
+}
+
+.produto p {
+  font-weight: bold;
+  margin: 0.5rem;
+}
+
+.produto a {
+  margin: 0.5rem;
+  background-color: #2e003e;
+  color: white;
+  padding: 0.5rem;
+  text-align: center;
+  border-radius: 4px;
+  text-decoration: none;
+}
+/* Estilo da barra de categorias */
+#categorias {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px auto;
+  padding: 10px;
+  background-color: #2e003e; /* roxo escuro */
+  border-radius: 12px;
+  max-width: 90%;
+}
+
+/* Estilo dos botões */
+#categorias button {
+  background-color: #2e003e; /* roxo médio */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Efeito ao passar o mouse */
+#categorias button:hover {
+  background-color: #2e003e; /* roxo claro no hover */
+  transform: scale(1.05);
+}/* Botão de favorito (coração) */
+.favorito-btn {
+  background: none;
+  border: none;
+  font-size: 1.7em;
+  cursor: pointer;
+  margin: 0.5rem 0;
+  color: #e53935;
+  transition: transform 0.1s, filter 0.2s;
+  outline: none;
+}
+
+.favorito-btn:active {
+  transform: scale(1.2);
+}
+
+.favorito-btn:hover {
+  filter: brightness(1.2);
+}
